@@ -30,8 +30,8 @@
             totalSpan.textContent = total;
         }
 
-        function eliminarDelCarrito(index) {
-            let producto = carrito[index];
+        function eliminarDelCarrito(n) {
+            let producto = carrito[n];
             if(producto == "Carne Asada") total -= 12;
             if(producto == "Costillas BBQ") total -= 18;
             if(producto == "Camarones") total -= 16;
@@ -41,12 +41,12 @@
             if(producto == "Lasagna") total -= 13;
             if(producto == "Spaghetti Alfredo") total -= 11;
             
-            carrito.splice(index, 1);
+            carrito.splice(n, 1);
             actualizarCarrito();
             alert("Producto eliminado");
         }
 
-        function mostrarMenuComidas() {
+        function mostrarMenuComidas() {// esto sirve para mostrar el menu de comidas y ocultar los otros paneles
             document.getElementById('panelCategorias').style.display = 'block';
             document.getElementById('panelCarnes').style.display = 'none';
             document.getElementById('panelMariscos').style.display = 'none';
@@ -207,5 +207,5 @@
             actualizarCarrito();
             ocultarPaneles();
         }
-        mostrarMenuComidas();
+        ocultarPaneles();
         actualizarCarrito();
