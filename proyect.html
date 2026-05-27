@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Restaurante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="main-panel">
+            <h2>    RESTAURANTE </h2>
+            
+            <div class="menu-principal">
+                <button class="btn-menu" onclick="mostrarMenuComidas()">1. Menú de comidas</button>
+                <button class="btn-menu" onclick="verCarrito()">2. Ver carrito </button>
+                <button class="btn-menu" onclick="quitarProducto()">3. Quitar producto</button>
+                <button class="btn-menu btn-action" onclick="comprar()">4. Comprar</button>
+                <button class="btn-menu btn-danger" onclick="salir()">5. Salir</button>
+            </div>
+
+            <div id="panelCategorias" class="sub-panel" style="display: block;">
+                <h2>MENÚ </h2>
+                <div class="grid-productos">
+                    <button onclick="mostrarCarnes()">1. Carnes</button>
+                    <button onclick="mostrarMariscos()">2. Mariscos</button>
+                    <button onclick="mostrarHamburguesas()">3. Hamburguesas</button>
+                    <button onclick="mostrarPastas()">4. Pastas</button>
+                    <button class="btn-back" onclick="ocultarPaneles()">5. Volver</button>
+                </div>
+            </div>
+
+            <div id="panelCarnes" class="sub-panel">
+                <h2>CARNES</h2>
+                <div class="grid-productos">
+                    <button onclick="agregarProducto('Carne Asada', 12)">1. Carne Asada - $12</button>
+                    <button onclick="agregarProducto('Costillas BBQ', 18)">2. Costillas BBQ - $18</button>
+                    <button class="btn-back" onclick="mostrarMenuComidas()">3. Volver</button>
+                </div>
+            </div>
+
+            <div id="panelMariscos" class="sub-panel">
+                <h2>MARISCOS</h2>
+                <div class="grid-productos">
+                    <button onclick="agregarProducto('Camarones', 16)">1. Camarones - $16</button>
+                    <button onclick="agregarProducto('Salmón', 20)">2. Salmón - $20</button>
+                    <button class="btn-back" onclick="mostrarMenuComidas()">3. Volver</button>
+                </div>
+            </div>
+
+            <div id="panelHamburguesas" class="sub-panel">
+                <h2>HAMBURGUESAS</h2>
+                <div class="grid-productos">
+                    <button onclick="agregarProducto('Hamburguesa Clásica', 9)">1. Hamburguesa Clásica - $9</button>
+                    <button onclick="agregarProducto('Hamburguesa Doble', 12)">2. Hamburguesa Doble - $12</button>
+                    <button class="btn-back" onclick="mostrarMenuComidas()">3. Volver</button>
+                </div>
+            </div>
+
+            <div id="panelPastas" class="sub-panel">
+                <h2>PASTAS</h2>
+                <div class="grid-productos">
+                    <button onclick="agregarProducto('Lasagna', 13)">1. Lasagna - $13</button>
+                    <button onclick="agregarProducto('Spaghetti Alfredo', 11)">2. Spaghetti Alfredo - $11</button>
+                    <button class="btn-back" onclick="mostrarMenuComidas()">3. Volver</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-panel">
+            <h2>Pedidos</h2>
+            <div id="listaCarrito">
+                <p>Carrito vacío</p>
+            </div>
+            <div class="total-box">
+                TOTAL: $<span id="total">0</span>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="proyecto.js"></script>
+</body>
+</html>
